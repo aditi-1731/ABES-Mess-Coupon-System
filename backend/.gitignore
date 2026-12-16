@@ -1,0 +1,25 @@
+# Python & virtualenvs
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment & secrets
+.env
+*.env.local
+
+# Local databases & test artifacts
+*.sqlite3
+*.db
+.coverage
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+
+# Static & media
+staticfiles/
+media/
+
+# Logs
+*.log

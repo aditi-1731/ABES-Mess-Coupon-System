@@ -9,15 +9,15 @@ This file is the single source of truth for tracking backend implementation prog
 - [x] Commit, push `step-00-plan`, and merge into `main`
 
 ## Step 1: Scaffold
-- [ ] Create Python virtual environment in `backend/.venv`
-- [ ] Create `requirements.txt` and `requirements-dev.txt` with pinned versions
-- [ ] Scaffold Django 5 project (`config/`) and all apps (`accounts`, `plans`, `menu`, `bookings`, `coupons`, `feedback`, `notifications`, `reports`, `ai`, `core`)
-- [ ] Configure `config/settings.py` from environment variables (`DEBUG`, `SECRET_KEY`, `ALLOWED_HOSTS`, `DATABASE_URL`, `CORS_ALLOWED_ORIGINS`, `DEMO_MODE`, `GEMINI_API_KEY`, `GEMINI_EMBED_MODEL`, `GEMINI_CHAT_MODEL`, `EMBED_DIM`, `QR_TOKEN_TTL_SECONDS`)
-- [ ] Create `.env.example`, `backend/.gitignore`, `pytest.ini`, `ruff.toml`
-- [ ] Configure DRF defaults (JWT auth, camelCase renderer/parser, pagination, throttling, drf-spectacular)
-- [ ] Implement `/api/health` endpoint
-- [ ] Run `python manage.py check` and `ruff check`
-- [ ] Commit, push `step-01-scaffold`, and merge into `main`
+- [x] Create Python virtual environment in `backend/.venv`
+- [x] Create `requirements.txt` and `requirements-dev.txt` with pinned versions
+- [x] Scaffold Django 5 project (`config/`) and all apps (`accounts`, `plans`, `menu`, `bookings`, `coupons`, `feedback`, `notifications`, `reports`, `ai`, `core`)
+- [x] Configure `config/settings.py` from environment variables (`DEBUG`, `SECRET_KEY`, `ALLOWED_HOSTS`, `DATABASE_URL`, `CORS_ALLOWED_ORIGINS`, `DEMO_MODE`, `GEMINI_API_KEY`, `GEMINI_EMBED_MODEL`, `GEMINI_CHAT_MODEL`, `EMBED_DIM`, `QR_TOKEN_TTL_SECONDS`)
+- [x] Create `.env.example`, `backend/.gitignore`, `pytest.ini`, `ruff.toml`
+- [x] Configure DRF defaults (JWT auth, camelCase renderer/parser, pagination, throttling, drf-spectacular)
+- [x] Implement `/api/health` endpoint
+- [x] Run `python manage.py check` and `ruff check`
+- [x] Commit, push `step-01-scaffold`, and merge into `main`
 
 ## Step 2: Database
 - [ ] Create `backend/docker-compose.yml` with `pgvector/pgvector:pg16`
